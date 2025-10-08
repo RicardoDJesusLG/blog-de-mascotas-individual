@@ -41,6 +41,7 @@
     <!-- Encabezado principal -->
     <header>
         <h1>Westeros Blog</h1>
+        
     </header>
 
     <!-- Contenido principal -->
@@ -50,25 +51,79 @@
             <p>Explora los secretos, teorías y detalles ocultos del universo de Westeros. Este blog está dedicado a fans que quieren saber más allá de lo que muestra la serie.</p>
         </section>
 
-        <section class="cards">
-            <div class="card">
+    <div id="carouselCards" class="carousel slide" data-bs-ride="carousel">
+    <div class="carousel-inner">
+
+        <!-- SLIDE 1 -->
+        <div class="carousel-item active">
+        <div class="container">
+            <div class="row justify-content-center">
+            <div class="col-md-4 mb-3">
+                <div class="card p-3 text-center">
                 <h3>¿Sabías que...</h3>
                 <p>La frase “Dracarys” significa “fuego de dragón” en Alto Valyrio, y fue inventada para la serie por el lingüista David J. Peterson.</p>
                 <a href="./targa.html">Conoce más</a>
+                </div>
             </div>
-
-            <div class="card">
+            <div class="col-md-4 mb-3">
+                <div class="card p-3 text-center">
                 <h3>El trono de hierro</h3>
-                <p>En los libros, el Trono de Hierro es mucho más grande e imponente que el de la serie. Se supone que es tan peligroso que ha herido a varios reyes.</p>
+                <p>En los libros, el Trono de Hierro es mucho más grande e imponente que el de la serie. Se supone que ha herido a varios reyes.</p>
                 <a href="./trono.html">Conoce más</a>
+                </div>
             </div>
-
-            <div class="card">
+            <div class="col-md-4 mb-3">
+                <div class="card p-3 text-center">
                 <h3>Actores y spoilers</h3>
-                <p>Kit Harington (Jon Snow) tuvo que mantener en secreto su "resurrección" durante casi un año antes del estreno de la sexta temporada.</p>
+                <p>Kit Harington (Jon Snow) tuvo que mantener en secreto su "resurrección" durante casi un año.</p><br>
                 <a href="./actores.html">Conoce más</a>
+                </div>
             </div>
-        </section>
+            </div>
+        </div>
+        </div>
+
+        <!-- SLIDE 2 -->
+        <div class="carousel-item">
+        <div class="container">
+            <div class="row justify-content-center">
+            <div class="col-md-4 mb-3">
+                <div class="card p-3 text-center">
+                <h3>Lenguas creadas</h3>
+                <p>El Alto Valyrio y el Dothraki fueron inventados por un lingüista profesional.</p><br>
+                <a href="./lenguas.html">Conoce más</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card p-3 text-center">
+                <h3>Direwolves reales</h3>
+                <p>Los lobos huargos fueron interpretados por perros de raza Northern Inuit.</p><br>
+                <a href="./huargos.html">Conoce más</a>
+                </div>
+            </div>
+            <div class="col-md-4 mb-3">
+                <div class="card p-3 text-center">
+                <h3>Rodaje</h3>
+                <p>La serie fue filmada en más de 10 países, incluyendo España e Islandia.</p><br>
+                <a href="./rodaje.html">Conoce más</a>
+                </div>
+            </div>
+            </div>
+        </div>
+        </div>
+
+    </div>
+
+    <!-- CONTROLES -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#carouselCards" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Anterior</span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#carouselCards" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="visually-hidden">Siguiente</span>
+    </button>
+    </div>
     </main>
 
     <!-- Footer -->
@@ -80,7 +135,7 @@
         </div>
     </footer>
 
-    
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
     
 </body>
 </html>

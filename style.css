@@ -132,3 +132,17 @@ footer p {
 .text-justify{
     text-align: justify;
 }
+
+/*Carrusel*/
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+    filter: invert(1); /* Invierte el color del icono */
+    background-color: rgba(0, 0, 0, 0.4); /* Fondo semitransparente oscuro */
+    border-radius: 50%; /* Opcional: bordes redondeados */
+    padding: 10px; /* Opcional: más área clickeable */
+}
+
+.carousel-control-prev,
+.carousel-control-next {
+    width: 10%; /* Ajusta el ancho de los controles */
+}
