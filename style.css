@@ -59,3 +59,69 @@ footer p {
 .footer {
     color: azure;
 }
+
+header {
+    background-image: url('https://lossietereinos.com/wp-content/uploads/2012/10/Rocadrag%C3%B3n.jpg'); /* Fondo del blog */
+    background-size: cover;
+    background-position: center;
+    background-color: grey;
+    height: 300px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    text-shadow: 2px 2px 4px #000;
+}
+
+header h1 {
+    font-size: 3em;
+}
+
+body {
+    font-family: 'Trajan Pro', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f2f2f2;
+    color: #333;
+}
+
+
+main {
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.intro {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.cards {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: center;
+}
+
+.card {
+    background-color: white;
+    border-radius: 8px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+    padding: 20px;
+    width: 300px;
+}
+
+.card h3 {
+    margin-top: 0;
+}
+
+footer {
+    background-color: rgb(47, 47, 47);
+    padding: 15px 0;
+    margin-top: 40px;
+}
+
+footer nav ul li a {
+    color: #eaeced;
+}
