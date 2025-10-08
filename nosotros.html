@@ -4,20 +4,44 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./style.css">
-    <title>¿Quiénes somos?</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+
+    <title>Sobre Nosotros</title>
 </head>
 <body>
     
-    <nav>
-        <ul>
-            <li><a href="index.html">Inicio</a></li>
-            <li><a href="nosotros.html">Quiénes somos</a></li>
-            <li><a href="contacto.html">Contacto</a></li>
+    <!--NAVBAR-->
+    <nav class="navbar navbar-expand-lg .bg-secondary-subtle">
+    <div class="container-fluid">
+        <a class="navbar-brand text-light" href="./index.html">
+            <img src="./imagenes/logo.jpg" alt="Logo" width="30" height="30" class="d-inline-block align-text-top me-2">
+            Inicio</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarSupportedContent">
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+            <a class="nav-link active text-light" aria-current="page" href="./nosotros.html">Nosotros</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link text-light" href="./contacto.html">Contacto</a>
+            </li>
         </ul>
+        <form class="d-flex" role="search">
+            <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search"/>
+            <button class="btn btn-outline-success" type="submit">Search</button>
+        </form>
+        </div>
+    </div>
     </nav>
+    <!--NAVBAR-->
+    <header>
+        <h1>Sobre Nosotros</h1>
+    </header>
 
     <main>
-        <h1>Quiénes somos</h1>
         <p>Somos el equipo especializado en Game of Thrones que hemos creado este sitio para compartir información y curiosidades sobre la serie y los libros.</p>
         <p>El objetivo de este proyecto compartir el gran al universo creado por George R.R. Martin.</p>
         <img src="imagenes/dragones-1.jpg" alt="Dragones">
