@@ -12,12 +12,12 @@ body {
 
 /*ROOT*/
 :root, [data-bs-theme=light] {
-    --bs-bodyprimary: #a5b3c998;
+    --bs-bodyprimary: rgba(170, 170, 170, 0.63);
 }
 
 /* Menú de navegación */
 nav {
-    background-color: #222;
+    background-color: #534949;
     padding: 10px 0;
 }
 nav ul {
@@ -113,7 +113,7 @@ footer p {
 }
 
 .card {
-    background-color: white;
+    background-color: rgb(170, 170, 170);
     border-radius: 8px;
     box-shadow: 0 2px 8px rgba(0,0,0,0.1);
     padding: 20px;
